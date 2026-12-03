@@ -1,5 +1,3 @@
-# cristallizza.py — istruzioni per Windows
-
 ## 1. Installazione (una volta sola)
 1. Installa Python 3.10 o più recente da https://www.python.org/downloads/ e spunta **"Add python.exe to PATH"**.
 2. Apri **PowerShell** nella cartella dove hai salvato `cristallizza.py` ed esegui:
